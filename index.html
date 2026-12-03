@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meet the Team Section | devChallenges.io</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Sora', sans-serif;
+      background-color: #F9FAFB;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 64px 24px;
+    }
+    .team {
+      max-width: 1200px;
+      width: 100%;
+      display: flex;
+      gap: 64px;
+      align-items: center;
+    }
+    .intro { flex: 0 0 30%; }
+    .eyebrow {
+      font-size: 14px;
+      font-weight: 600;
+      color: #2E7CF6;
+      margin-bottom: 16px;
+    }
+    .intro h1 {
+      font-size: 36px;
+      font-weight: 600;
+      line-height: 1.3;
+      color: #111729;
+      margin-bottom: 16px;
+    }
+    .intro p {
+      font-size: 16px;
+      line-height: 1.7;
+      color: #677489;
+    }
+    .grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 16px;
+    }
+    .member {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3.5;
+    }
+    .member--wide { grid-column: span 3; }
+    .member--narrow { grid-column: span 2; }
+    .member img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
+    .member__overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(217, 217, 217, 0) 0%, rgba(0, 0, 0, 0.8) 100%);
+    }
+    .member__info {
+      position: absolute;
+      left: 16px;
+      bottom: 16px;
+      color: #FFFFFF;
+    }
+    .member__name {
+      font-size: 16px;
+      font-weight: 600;
+    }
+    .member__role {
+      font-size: 13px;
+      opacity: 0.9;
+      margin-top: 4px;
+    }
+    @media (max-width: 900px) {
+      .team {
+        flex-direction: column;
+        gap: 48px;
+      }
+      .intro { flex: 1 1 auto; }
+      .grid { grid-template-columns: repeat(2, 1fr); width: 100%; }
+      .member--wide, .member--narrow { grid-column: span 1; }
+    }
+    @media (max-width: 560px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="team">
+    <section class="intro">
+      <p class="eyebrow">Our team</p>
+      <h1>Meet the brain</h1>
+      <p>We are proud to have them as part of our community and look forward to continuing to push the boundaries of what's possible in the world of digital art.</p>
+    </section>
+    <section class="grid">
+      <article class="member member--wide">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop" alt="Portrait of Liam Novak" />
+        <div class="member__overlay"></div>
+        <div class="member__info">
+          <p class="member__name">Liam Novak</p>
+          <p class="member__role">Software Engineer</p>
+        </div>
+      </article>
+      <article class="member member--wide">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=800&auto=format&fit=crop" alt="Portrait of Sophia Moretti" />
+        <div class="member__overlay"></div>
+        <div class="member__info">
+          <p class="member__name">Sophia Moretti</p>
+          <p class="member__role">Business Development Manager</p>
+        </div>
+      </article>
+      <article class="member member--narrow">
+        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=800&auto=format&fit=crop" alt="Portrait of Ethan Rossi" />
+        <div class="member__overlay"></div>
+        <div class="member__info">
+          <p class="member__name">Ethan Rossi</p>
+          <p class="member__role">Business Development Manager</p>
+        </div>
+      </article>
+      <article class="member member--narrow">
+        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=800&auto=format&fit=crop" alt="Portrait of Isabella Ricci" />
+        <div class="member__overlay"></div>
+        <div class="member__info">
+          <p class="member__name">Isabella Ricci</p>
+          <p class="member__role">UX Designer</p>
+        </div>
+      </article>
+      <article class="member member--narrow">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=800&auto=format&fit=crop" alt="Portrait of Noah Conti" />
+        <div class="member__overlay"></div>
+        <div class="member__info">
+          <p class="member__name">Noah Conti</p>
+          <p class="member__role">Content Creator</p>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
